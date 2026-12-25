@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1000" fill="none">
+  <defs>
+    <linearGradient id="sunset" x1="120" y1="130" x2="1290" y2="870" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFA080"/>
+      <stop offset=".52" stop-color="#F099B9"/>
+      <stop offset="1" stop-color="#A0B1F5"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#sunset)" stroke-width="1.2" opacity=".42">
+    <path d="m88 166 151 86 178-112 158 158 191-86 162 145 176-81 184 101"/>
+    <path d="m88 166 61 219 90-133 66 212 112-324 99 251 150-67 17 217 191-89 123 207 176-223 62 296"/>
+    <path d="m149 385 156 79 112-324 100 432 249-300 17 217 191-89 123 207 238-148"/>
+    <path d="m305 464 117 177 95-69 9-280 150 191 168-203 23 162 123 207 176-81"/>
+    <path d="m422 641 95 145 177-303 128 132 168-203 123 207 121-15"/>
+    <path d="m517 786 177-303 127 341 128-209 168-203 123 207"/>
+    <path d="m694 483 127 341 23-548 145 311 168-203"/>
+    <path d="m844 698 145-111 168 207 88-317"/>
+  </g>
+  <g fill="#FFA080">
+    <circle cx="88" cy="166" r="5"/><circle cx="305" cy="464" r="4"/>
+    <circle cx="422" cy="641" r="5"/><circle cx="694" cy="483" r="6"/>
+    <circle cx="989" cy="587" r="4"/><circle cx="1235" cy="794" r="5"/>
+  </g>
+  <g fill="#F099B9">
+    <circle cx="239" cy="252" r="4"/><circle cx="575" cy="298" r="5"/>
+    <circle cx="821" cy="824" r="5"/><circle cx="1165" cy="386" r="4"/>
+  </g>
+  <g fill="#A0B1F5">
+    <circle cx="417" cy="140" r="4"/><circle cx="846" cy="193" r="4"/>
+    <circle cx="1112" cy="587" r="5"/><circle cx="1358" cy="483" r="4"/>
+  </g>
+</svg>
