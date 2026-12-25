@@ -387,7 +387,7 @@ qsa('[data-exp]').forEach(el => expObs.observe(el));
 const statTargets = {
   sLc:   { from: 0,   to: 100,  suffix: '+', decimals: 0  },
   sGpa:  { from: 0,   to: 9.33, suffix: '',  decimals: 2  },
-  sProj: { from: 0,   to: 4,    suffix: '',  decimals: 0  },
+  sProj: { from: 0,   to: 16,   suffix: '',  decimals: 0  },
   sLang: { from: 0,   to: 8,    suffix: '',  decimals: 0  },
 };
 

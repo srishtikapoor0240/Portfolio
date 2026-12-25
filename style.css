@@ -757,6 +757,7 @@ body:not(.portfolio-main){
 .project-action-quiet{cursor:pointer;}
 .project-action-disabled{color:rgba(216,194,210,.7);border-style:dashed;background:transparent;cursor:default;}
 .project-action-disabled:hover{transform:none;background:transparent;border-color:rgba(255,181,188,.26);}
+.projects-more{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:20px;color:var(--muted);font-size:12px;}
 .resume-actions{display:flex;justify-content:flex-end;margin-top:12px;}
 
 /* ================================================================
